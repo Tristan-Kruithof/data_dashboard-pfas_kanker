@@ -16,7 +16,7 @@
 -
 
 
-## Step by step guide
+## Guide
 -
 
 
