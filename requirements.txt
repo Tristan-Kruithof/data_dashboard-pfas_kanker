@@ -1,0 +1,8 @@
+faicons==0.2.2
+matplotlib==3.11.2
+palmerpenguins==0.1.6
+pandas==3.1.2
+plotly==7.2.0
+ridgeplot==0.6.0
+shiny==1.9.0
+shinywidgets==0.8.2
