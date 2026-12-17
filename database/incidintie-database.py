@@ -22,6 +22,6 @@ db_name = "database.db"
 
 conn = sqlite3.connect(db_name)
 df_incidentie.to_sql("incidentie", conn, if_exists="replace", index=False)
-#pfas_df.to_sql("incidentie", conn, if_exists="replace", index=False)
+pfas_df.to_sql("pfas", conn, if_exists="replace", index=False)
 
 conn.close()
